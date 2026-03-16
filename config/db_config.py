@@ -1,0 +1,5 @@
+DB_URL = "jdbc:postgresql://localhost:5432/retailx"
+DB_USER = "postgres"
+DB_PASSWORD = "postgres"
+DB_DRIVER = "org.postgresql.Driver"
+DB_JAR = "/home/adityaksi301/my_airflow/dags/spark_programs/Jars/postgresql-42.5.4.jar"

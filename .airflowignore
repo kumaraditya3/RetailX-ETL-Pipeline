@@ -1,0 +1,4 @@
+spark_jobs/
+spark_jobs/bronze/
+spark_jobs/silver/
+spark_jobs/gold/

@@ -1,0 +1,15 @@
+pipeline:
+  name: retailx_retail_pipeline
+  base_path: /home/adityaksi301/my_airflow/dags/retailx_retail_pipeline
+
+paths:
+  raw: data/raw
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+
+spark:
+  shuffle_partitions: "8"
+  driver_memory: 2g
+  adaptive_enabled: "true"
+  jar_path: /home/adityaksi301/my_airflow/dags/spark_programs/Jars/postgresql-42.5.4.jar
